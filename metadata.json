@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Cambridge Test Generator",
+  "description": "A high-end test generation suite for Class 10th PTB syllabus, featuring A4 sheet formatting for The Royal Cambridge school.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
